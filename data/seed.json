@@ -1,26 +1,19 @@
 {
   "tenants": [
-    {
-      "id": "tenant_acme",
-      "name": "Acme Corp",
-      "apiToken": "sk_live_acme_7f3a9c2b",
-      "creditBudget": 500,
-      "ratePerSecond": 5
-    },
-    {
-      "id": "tenant_globex",
-      "name": "Globex",
-      "apiToken": "sk_live_globex_4d8e1f6a",
-      "creditBudget": 200,
-      "ratePerSecond": 2
-    },
-    {
-      "id": "tenant_initech",
-      "name": "Initech",
-      "apiToken": "sk_live_initech_9b2c5a0d",
-      "creditBudget": 50,
-      "ratePerSecond": 1
-    }
+    { "id": "tenant_acme", "name": "Acme Corp", "plan": "pro", "creditBudget": 500, "ratePerSecond": 5, "burst": 10 },
+    { "id": "tenant_globex", "name": "Globex", "plan": "pro", "creditBudget": 200, "ratePerSecond": 5, "burst": 10 },
+    { "id": "tenant_initech", "name": "Initech", "plan": "free", "creditBudget": 50, "ratePerSecond": 1, "burst": 2 },
+    { "id": "tenant_hooli", "name": "Hooli", "plan": "enterprise", "creditBudget": 5000, "ratePerSecond": 20, "burst": 40 }
+  ],
+  "apiKeys": [
+    { "key": "sk_live_acme_write_7f3a9c2b", "tenantId": "tenant_acme", "scope": "write" },
+    { "key": "sk_live_acme_read_1a2b3c4d", "tenantId": "tenant_acme", "scope": "read" },
+    { "key": "sk_live_globex_write_4d8e1f6a", "tenantId": "tenant_globex", "scope": "write" },
+    { "key": "sk_live_globex_read_5e6f7a8b", "tenantId": "tenant_globex", "scope": "read" },
+    { "key": "sk_live_initech_write_9b2c5a0d", "tenantId": "tenant_initech", "scope": "write" },
+    { "key": "sk_live_initech_read_0d1e2f3a", "tenantId": "tenant_initech", "scope": "read" },
+    { "key": "sk_live_hooli_write_3c4d5e6f", "tenantId": "tenant_hooli", "scope": "write" },
+    { "key": "sk_live_hooli_read_7a8b9c0d", "tenantId": "tenant_hooli", "scope": "read" }
   ],
   "tools": [
     { "id": "web_search", "name": "Web Search", "creditCost": 5, "enabled": true },
@@ -29,44 +22,19 @@
     { "id": "data_extract", "name": "Data Extraction", "creditCost": 8, "enabled": true },
     { "id": "image_gen", "name": "Image Generation", "creditCost": 25, "enabled": true },
     { "id": "send_email", "name": "Send Email", "creditCost": 2, "enabled": true },
+    { "id": "transcribe", "name": "Audio Transcription", "creditCost": 12, "enabled": true },
     { "id": "legacy_scrape", "name": "Legacy Scraper", "creditCost": 4, "enabled": false }
   ],
   "tasks": [
-    {
-      "id": "task_1001",
-      "tenantId": "tenant_acme",
-      "toolId": "web_search",
-      "status": "succeeded",
-      "input": { "query": "best espresso beans" },
-      "creditsCharged": 5,
-      "createdAt": "2026-06-01T09:00:00.000Z"
-    },
-    {
-      "id": "task_1002",
-      "tenantId": "tenant_acme",
-      "toolId": "llm_completion",
-      "status": "succeeded",
-      "input": { "prompt": "summarise the attached doc" },
-      "creditsCharged": 10,
-      "createdAt": "2026-06-01T09:05:00.000Z"
-    },
-    {
-      "id": "task_1003",
-      "tenantId": "tenant_acme",
-      "toolId": "code_exec",
-      "status": "failed",
-      "input": { "language": "python", "source": "print(1/0)" },
-      "creditsCharged": 15,
-      "createdAt": "2026-06-01T09:10:00.000Z"
-    },
-    {
-      "id": "task_2001",
-      "tenantId": "tenant_globex",
-      "toolId": "data_extract",
-      "status": "succeeded",
-      "input": { "url": "https://example.com/report.pdf" },
-      "creditsCharged": 8,
-      "createdAt": "2026-06-02T14:30:00.000Z"
-    }
+    { "id": "task_0001", "tenantId": "tenant_acme", "toolId": "web_search", "status": "queued", "input": { "query": "espresso beans" }, "creditsCharged": 5, "createdAt": "2026-06-08T08:00:00.000Z", "updatedAt": "2026-06-08T08:00:00.000Z" },
+    { "id": "task_0002", "tenantId": "tenant_acme", "toolId": "llm_completion", "status": "running", "input": { "prompt": "summarise" }, "creditsCharged": 10, "createdAt": "2026-06-08T08:01:00.000Z", "updatedAt": "2026-06-08T08:02:00.000Z" },
+    { "id": "task_0003", "tenantId": "tenant_acme", "toolId": "code_exec", "status": "succeeded", "input": { "language": "python" }, "creditsCharged": 15, "createdAt": "2026-06-08T08:03:00.000Z", "updatedAt": "2026-06-08T08:05:00.000Z" },
+    { "id": "task_0004", "tenantId": "tenant_acme", "toolId": "image_gen", "status": "queued", "input": { "prompt": "a logo" }, "creditsCharged": 25, "createdAt": "2026-06-08T08:06:00.000Z", "updatedAt": "2026-06-08T08:06:00.000Z" },
+    { "id": "task_0005", "tenantId": "tenant_acme", "toolId": "send_email", "status": "succeeded", "input": { "to": "x@y.com" }, "creditsCharged": 2, "createdAt": "2026-06-08T08:07:00.000Z", "updatedAt": "2026-06-08T08:08:00.000Z" },
+    { "id": "task_0006", "tenantId": "tenant_globex", "toolId": "data_extract", "status": "running", "input": { "url": "https://example.com" }, "creditsCharged": 8, "createdAt": "2026-06-08T09:00:00.000Z", "updatedAt": "2026-06-08T09:01:00.000Z" },
+    { "id": "task_0007", "tenantId": "tenant_globex", "toolId": "transcribe", "status": "queued", "input": { "audioUrl": "https://example.com/a.mp3" }, "creditsCharged": 12, "createdAt": "2026-06-08T09:02:00.000Z", "updatedAt": "2026-06-08T09:02:00.000Z" },
+    { "id": "task_0008", "tenantId": "tenant_initech", "toolId": "web_search", "status": "queued", "input": { "query": "tps reports" }, "creditsCharged": 5, "createdAt": "2026-06-08T10:00:00.000Z", "updatedAt": "2026-06-08T10:00:00.000Z" },
+    { "id": "task_0009", "tenantId": "tenant_hooli", "toolId": "llm_completion", "status": "succeeded", "input": { "prompt": "draft" }, "creditsCharged": 10, "createdAt": "2026-06-08T11:00:00.000Z", "updatedAt": "2026-06-08T11:01:00.000Z" },
+    { "id": "task_0010", "tenantId": "tenant_hooli", "toolId": "image_gen", "status": "running", "input": { "prompt": "banner" }, "creditsCharged": 25, "createdAt": "2026-06-08T11:02:00.000Z", "updatedAt": "2026-06-08T11:03:00.000Z" }
   ]
 }

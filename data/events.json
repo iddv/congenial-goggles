@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "ev_0141",
+    "tenantId": "tenant_globex",
+    "toolId": "send_email",
+    "taskId": "task_hist_0141",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 118,
+    "timestamp": "2026-05-26T02:42:16.013Z"
+  },
+  {
+    "id": "ev_0037",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0037",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2361,
+    "timestamp": "2026-05-26T03:10:33.688Z"
+  },
+  {
+    "id": "ev_0211",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0211",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 271,
+    "timestamp": "2026-05-26T04:09:59.681Z"
+  },
+  {
+    "id": "ev_0173",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0173",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2434,
+    "timestamp": "2026-05-26T04:57:59.682Z"
+  },
+  {
+    "id": "ev_0172",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0172",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 7591,
+    "timestamp": "2026-05-26T05:54:22.037Z"
+  },
+  {
+    "id": "ev_0181",
+    "tenantId": "tenant_globex",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0181",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 3595,
+    "timestamp": "2026-05-26T06:25:47.346Z"
+  },
+  {
+    "id": "ev_0193",
+    "tenantId": "tenant_acme",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0193",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 2289,
+    "timestamp": "2026-05-26T07:10:28.702Z"
+  },
+  {
+    "id": "ev_0049",
+    "tenantId": "tenant_globex",
+    "toolId": "send_email",
+    "taskId": "task_hist_0049",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 204,
+    "timestamp": "2026-05-26T15:08:21.984Z"
+  },
+  {
+    "id": "ev_0105",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0105",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 4372,
+    "timestamp": "2026-05-26T17:40:41.240Z"
+  },
+  {
+    "id": "ev_0012",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0012",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 203,
+    "timestamp": "2026-05-26T17:40:46.726Z"
+  },
+  {
+    "id": "ev_0218",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0218",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 76,
+    "timestamp": "2026-05-26T18:27:58.194Z"
+  },
+  {
+    "id": "ev_0217",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0217",
+    "status": "failed",
+    "creditsCharged": 10,
+    "latencyMs": 2377,
+    "timestamp": "2026-05-26T19:09:33.804Z"
+  },
+  {
+    "id": "ev_0107",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0107",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 561,
+    "timestamp": "2026-05-26T23:34:11.981Z"
+  },
+  {
+    "id": "ev_0128",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0128",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 1892,
+    "timestamp": "2026-05-27T03:16:08.026Z"
+  },
+  {
+    "id": "ev_0220",
+    "tenantId": "tenant_globex",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0220",
+    "status": "failed",
+    "creditsCharged": 25,
+    "latencyMs": 5290,
+    "timestamp": "2026-05-27T04:21:56.482Z"
+  },
+  {
+    "id": "ev_0087",
+    "tenantId": "tenant_globex",
+    "toolId": "send_email",
+    "taskId": "task_hist_0087",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 168,
+    "timestamp": "2026-05-27T06:45:26.616Z"
+  },
+  {
+    "id": "ev_0068",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0068",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 124,
+    "timestamp": "2026-05-27T06:48:53.556Z"
+  },
+  {
+    "id": "ev_0130",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0130",
+    "status": "failed",
+    "creditsCharged": 10,
+    "latencyMs": 668,
+    "timestamp": "2026-05-27T07:12:32.300Z"
+  },
+  {
+    "id": "ev_0089",
+    "tenantId": "tenant_acme",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0089",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 3584,
+    "timestamp": "2026-05-27T07:38:50.770Z"
+  },
+  {
+    "id": "ev_0197",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0197",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1312,
+    "timestamp": "2026-05-27T07:56:18.327Z"
+  },
+  {
+    "id": "ev_0115",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0115",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 1524,
+    "timestamp": "2026-05-27T08:23:02.829Z"
+  },
+  {
+    "id": "ev_0182",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0182",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 606,
+    "timestamp": "2026-05-27T08:55:21.879Z"
+  },
+  {
+    "id": "ev_0171",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0171",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 557,
+    "timestamp": "2026-05-27T09:39:11.212Z"
+  },
+  {
+    "id": "ev_0066",
+    "tenantId": "tenant_globex",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0066",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 7214,
+    "timestamp": "2026-05-27T10:42:38.074Z"
+  },
+  {
+    "id": "ev_0109",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0109",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 5391,
+    "timestamp": "2026-05-27T11:02:53.843Z"
+  },
+  {
+    "id": "ev_0213",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0213",
+    "status": "failed",
+    "creditsCharged": 15,
+    "latencyMs": 2412,
+    "timestamp": "2026-05-27T12:52:20.376Z"
+  },
+  {
+    "id": "ev_0233",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0233",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 7836,
+    "timestamp": "2026-05-27T13:47:07.157Z"
+  },
+  {
+    "id": "ev_0126",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0126",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 3007,
+    "timestamp": "2026-05-27T19:18:26.481Z"
+  },
+  {
+    "id": "ev_0209",
+    "tenantId": "tenant_initech",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0209",
+    "status": "failed",
+    "creditsCharged": 15,
+    "latencyMs": 1414,
+    "timestamp": "2026-05-27T21:27:09.154Z"
+  },
+  {
+    "id": "ev_0031",
+    "tenantId": "tenant_globex",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0031",
+    "status": "failed",
+    "creditsCharged": 8,
+    "latencyMs": 984,
+    "timestamp": "2026-05-27T21:53:42.138Z"
+  },
+  {
+    "id": "ev_0153",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0153",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 3228,
+    "timestamp": "2026-05-27T23:37:31.982Z"
+  },
+  {
+    "id": "ev_0017",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0017",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 323,
+    "timestamp": "2026-05-27T23:45:39.234Z"
+  },
+  {
+    "id": "ev_0159",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0159",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 652,
+    "timestamp": "2026-05-28T00:23:01.333Z"
+  },
+  {
+    "id": "ev_0052",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0052",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 4214,
+    "timestamp": "2026-05-28T00:47:36.755Z"
+  },
+  {
+    "id": "ev_0222",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0222",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1562,
+    "timestamp": "2026-05-28T01:18:59.988Z"
+  },
+  {
+    "id": "ev_0064",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0064",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 100,
+    "timestamp": "2026-05-28T01:33:11.855Z"
+  },
+  {
+    "id": "ev_0204",
+    "tenantId": "tenant_initech",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0204",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 8338,
+    "timestamp": "2026-05-28T06:20:46.060Z"
+  },
+  {
+    "id": "ev_0112",
+    "tenantId": "tenant_globex",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0112",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1025,
+    "timestamp": "2026-05-28T07:21:29.139Z"
+  },
+  {
+    "id": "ev_0133",
+    "tenantId": "tenant_globex",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0133",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 3541,
+    "timestamp": "2026-05-28T08:06:27.494Z"
+  },
+  {
+    "id": "ev_0024",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0024",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 1670,
+    "timestamp": "2026-05-28T08:46:01.725Z"
+  },
+  {
+    "id": "ev_0058",
+    "tenantId": "tenant_globex",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0058",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 3084,
+    "timestamp": "2026-05-28T10:11:49.723Z"
+  },
+  {
+    "id": "ev_0223",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0223",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 537,
+    "timestamp": "2026-05-28T11:31:20.693Z"
+  },
+  {
+    "id": "ev_0195",
+    "tenantId": "tenant_acme",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0195",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 6855,
+    "timestamp": "2026-05-28T13:08:26.032Z"
+  },
+  {
+    "id": "ev_0214",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0214",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 5658,
+    "timestamp": "2026-05-28T14:01:00.097Z"
+  },
+  {
+    "id": "ev_0188",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0188",
+    "status": "canceled",
+    "creditsCharged": 5,
+    "latencyMs": 379,
+    "timestamp": "2026-05-28T14:12:28.777Z"
+  },
+  {
+    "id": "ev_0038",
+    "tenantId": "tenant_acme",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0038",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 2741,
+    "timestamp": "2026-05-28T15:02:09.915Z"
+  },
+  {
+    "id": "ev_0228",
+    "tenantId": "tenant_globex",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0228",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 3224,
+    "timestamp": "2026-05-28T15:06:41.759Z"
+  },
+  {
+    "id": "ev_0235",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0235",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1434,
+    "timestamp": "2026-05-28T20:00:12.186Z"
+  },
+  {
+    "id": "ev_0073",
+    "tenantId": "tenant_globex",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0073",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 4394,
+    "timestamp": "2026-05-28T20:39:29.947Z"
+  },
+  {
+    "id": "ev_0116",
+    "tenantId": "tenant_acme",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0116",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 3394,
+    "timestamp": "2026-05-28T21:15:06.023Z"
+  },
+  {
+    "id": "ev_0032",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0032",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 211,
+    "timestamp": "2026-05-28T21:57:09.670Z"
+  },
+  {
+    "id": "ev_0124",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0124",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 144,
+    "timestamp": "2026-05-28T22:06:47.843Z"
+  },
+  {
+    "id": "ev_0123",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0123",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 140,
+    "timestamp": "2026-05-28T22:44:06.147Z"
+  },
+  {
+    "id": "ev_0127",
+    "tenantId": "tenant_globex",
+    "toolId": "web_search",
+    "taskId": "task_hist_0127",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 365,
+    "timestamp": "2026-05-29T00:44:52.453Z"
+  },
+  {
+    "id": "ev_0174",
+    "tenantId": "tenant_globex",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0174",
+    "status": "canceled",
+    "creditsCharged": 15,
+    "latencyMs": 1781,
+    "timestamp": "2026-05-29T04:18:51.330Z"
+  },
+  {
+    "id": "ev_0132",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0132",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 468,
+    "timestamp": "2026-05-29T04:21:15.775Z"
+  },
+  {
+    "id": "ev_0020",
+    "tenantId": "tenant_globex",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0020",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 1358,
+    "timestamp": "2026-05-29T04:58:15.472Z"
+  },
+  {
+    "id": "ev_0091",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0091",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1048,
+    "timestamp": "2026-05-29T07:02:44.409Z"
+  },
+  {
+    "id": "ev_0035",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0035",
+    "status": "failed",
+    "creditsCharged": 2,
+    "latencyMs": 318,
+    "timestamp": "2026-05-29T09:43:20.874Z"
+  },
+  {
+    "id": "ev_0027",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0027",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 1281,
+    "timestamp": "2026-05-29T12:09:05.287Z"
+  },
+  {
+    "id": "ev_0120",
+    "tenantId": "tenant_globex",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0120",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 2935,
+    "timestamp": "2026-05-29T13:27:01.091Z"
+  },
+  {
+    "id": "ev_0219",
+    "tenantId": "tenant_initech",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0219",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1646,
+    "timestamp": "2026-05-29T15:34:36.945Z"
+  },
+  {
+    "id": "ev_0229",
+    "tenantId": "tenant_globex",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0229",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 3489,
+    "timestamp": "2026-05-29T16:30:08.201Z"
+  },
+  {
+    "id": "ev_0004",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0004",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1204,
+    "timestamp": "2026-05-29T18:53:30.795Z"
+  },
+  {
+    "id": "ev_0055",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0055",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1126,
+    "timestamp": "2026-05-29T19:47:30.786Z"
+  },
+  {
+    "id": "ev_0003",
+    "tenantId": "tenant_globex",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0003",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 2582,
+    "timestamp": "2026-05-29T21:55:06.970Z"
+  },
+  {
+    "id": "ev_0007",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0007",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 1420,
+    "timestamp": "2026-05-29T22:09:15.499Z"
+  },
+  {
+    "id": "ev_0238",
+    "tenantId": "tenant_globex",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0238",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 6133,
+    "timestamp": "2026-05-29T22:32:29.627Z"
+  },
+  {
+    "id": "ev_0062",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0062",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 2631,
+    "timestamp": "2026-05-30T00:08:58.398Z"
+  },
+  {
+    "id": "ev_0177",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0177",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 873,
+    "timestamp": "2026-05-30T02:46:34.743Z"
+  },
+  {
+    "id": "ev_0212",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0212",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 3217,
+    "timestamp": "2026-05-30T04:08:28.402Z"
+  },
+  {
+    "id": "ev_0131",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0131",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 3978,
+    "timestamp": "2026-05-30T08:26:31.216Z"
+  },
+  {
+    "id": "ev_0231",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0231",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 993,
+    "timestamp": "2026-05-30T09:27:30.576Z"
+  },
+  {
+    "id": "ev_0143",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0143",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 2922,
+    "timestamp": "2026-05-30T09:38:48.847Z"
+  },
+  {
+    "id": "ev_0156",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0156",
+    "status": "failed",
+    "creditsCharged": 25,
+    "latencyMs": 5734,
+    "timestamp": "2026-05-30T14:05:54.491Z"
+  },
+  {
+    "id": "ev_0178",
+    "tenantId": "tenant_globex",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0178",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 2485,
+    "timestamp": "2026-05-30T14:34:43.145Z"
+  },
+  {
+    "id": "ev_0051",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0051",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2162,
+    "timestamp": "2026-05-30T14:38:01.520Z"
+  },
+  {
+    "id": "ev_0018",
+    "tenantId": "tenant_acme",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0018",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 2619,
+    "timestamp": "2026-05-30T15:35:09.006Z"
+  },
+  {
+    "id": "ev_0077",
+    "tenantId": "tenant_globex",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0077",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2030,
+    "timestamp": "2026-05-30T16:27:25.518Z"
+  },
+  {
+    "id": "ev_0042",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0042",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 3468,
+    "timestamp": "2026-05-30T20:56:40.386Z"
+  },
+  {
+    "id": "ev_0237",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0237",
+    "status": "failed",
+    "creditsCharged": 5,
+    "latencyMs": 226,
+    "timestamp": "2026-05-30T22:43:22.146Z"
+  },
+  {
+    "id": "ev_0047",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0047",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 2891,
+    "timestamp": "2026-05-30T23:31:30.995Z"
+  },
+  {
+    "id": "ev_0225",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0225",
+    "status": "failed",
+    "creditsCharged": 12,
+    "latencyMs": 3555,
+    "timestamp": "2026-05-30T23:41:21.744Z"
+  },
+  {
+    "id": "ev_0083",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0083",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 2131,
+    "timestamp": "2026-05-31T00:29:55.452Z"
+  },
+  {
+    "id": "ev_0149",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0149",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2224,
+    "timestamp": "2026-05-31T01:03:31.012Z"
+  },
+  {
+    "id": "ev_0134",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0134",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 311,
+    "timestamp": "2026-05-31T02:55:11.924Z"
+  },
+  {
+    "id": "ev_0163",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0163",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 4185,
+    "timestamp": "2026-05-31T02:57:08.895Z"
+  },
+  {
+    "id": "ev_0039",
+    "tenantId": "tenant_globex",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0039",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1253,
+    "timestamp": "2026-05-31T05:38:55.176Z"
+  },
+  {
+    "id": "ev_0162",
+    "tenantId": "tenant_acme",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0162",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 3758,
+    "timestamp": "2026-05-31T09:58:07.399Z"
+  },
+  {
+    "id": "ev_0158",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0158",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2542,
+    "timestamp": "2026-05-31T10:24:04.768Z"
+  },
+  {
+    "id": "ev_0002",
+    "tenantId": "tenant_acme",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0002",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 6487,
+    "timestamp": "2026-05-31T11:11:08.267Z"
+  },
+  {
+    "id": "ev_0067",
+    "tenantId": "tenant_globex",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0067",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2036,
+    "timestamp": "2026-05-31T12:06:08.612Z"
+  },
+  {
+    "id": "ev_0154",
+    "tenantId": "tenant_globex",
+    "toolId": "web_search",
+    "taskId": "task_hist_0154",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 231,
+    "timestamp": "2026-05-31T12:16:25.265Z"
+  },
+  {
+    "id": "ev_0191",
+    "tenantId": "tenant_initech",
+    "toolId": "send_email",
+    "taskId": "task_hist_0191",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 237,
+    "timestamp": "2026-05-31T13:06:07.777Z"
+  },
+  {
+    "id": "ev_0239",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0239",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1438,
+    "timestamp": "2026-05-31T14:04:12.204Z"
+  },
+  {
+    "id": "ev_0085",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0085",
+    "status": "failed",
+    "creditsCharged": 15,
+    "latencyMs": 2230,
+    "timestamp": "2026-05-31T14:21:57.804Z"
+  },
+  {
+    "id": "ev_0090",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0090",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 3314,
+    "timestamp": "2026-05-31T16:53:19.098Z"
+  },
+  {
+    "id": "ev_0189",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0189",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 3451,
+    "timestamp": "2026-05-31T19:08:25.566Z"
+  },
+  {
+    "id": "ev_0092",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0092",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 219,
+    "timestamp": "2026-05-31T19:34:43.052Z"
+  },
+  {
+    "id": "ev_0200",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0200",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 2992,
+    "timestamp": "2026-05-31T20:46:03.955Z"
+  },
+  {
+    "id": "ev_0199",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0199",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1113,
+    "timestamp": "2026-05-31T21:48:53.558Z"
+  },
+  {
+    "id": "ev_0060",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0060",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 7586,
+    "timestamp": "2026-05-31T23:04:14.336Z"
+  },
+  {
+    "id": "ev_0043",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0043",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 3143,
+    "timestamp": "2026-06-01T01:03:03.244Z"
+  },
+  {
+    "id": "ev_0147",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0147",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 168,
+    "timestamp": "2026-06-01T02:33:55.055Z"
+  },
+  {
+    "id": "ev_0221",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0221",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1282,
+    "timestamp": "2026-06-01T03:07:22.091Z"
+  },
+  {
+    "id": "ev_0061",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0061",
+    "status": "failed",
+    "creditsCharged": 15,
+    "latencyMs": 1734,
+    "timestamp": "2026-06-01T03:39:47.748Z"
+  },
+  {
+    "id": "ev_0210",
+    "tenantId": "tenant_initech",
+    "toolId": "send_email",
+    "taskId": "task_hist_0210",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 293,
+    "timestamp": "2026-06-01T03:52:23.241Z"
+  },
+  {
+    "id": "ev_0119",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0119",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 4762,
+    "timestamp": "2026-06-01T06:19:35.596Z"
+  },
+  {
+    "id": "ev_0023",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0023",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 610,
+    "timestamp": "2026-06-01T06:37:24.202Z"
+  },
+  {
+    "id": "ev_0001",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0001",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 616,
+    "timestamp": "2026-06-01T07:01:11.662Z"
+  },
+  {
+    "id": "ev_0138",
+    "tenantId": "tenant_initech",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0138",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1265,
+    "timestamp": "2026-06-01T07:39:53.412Z"
+  },
+  {
+    "id": "ev_0036",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0036",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 4602,
+    "timestamp": "2026-06-01T08:25:32.634Z"
+  },
+  {
+    "id": "ev_0046",
+    "tenantId": "tenant_globex",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0046",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 4152,
+    "timestamp": "2026-06-01T09:30:27.134Z"
+  },
+  {
+    "id": "ev_0008",
+    "tenantId": "tenant_globex",
+    "toolId": "send_email",
+    "taskId": "task_hist_0008",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 126,
+    "timestamp": "2026-06-01T10:04:10.020Z"
+  },
+  {
+    "id": "ev_0013",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0013",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 112,
+    "timestamp": "2026-06-01T11:33:19.775Z"
+  },
+  {
+    "id": "ev_0076",
+    "tenantId": "tenant_initech",
+    "toolId": "send_email",
+    "taskId": "task_hist_0076",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 138,
+    "timestamp": "2026-06-01T12:43:15.014Z"
+  },
+  {
+    "id": "ev_0215",
+    "tenantId": "tenant_globex",
+    "toolId": "send_email",
+    "taskId": "task_hist_0215",
+    "status": "canceled",
+    "creditsCharged": 2,
+    "latencyMs": 313,
+    "timestamp": "2026-06-01T16:28:20.501Z"
+  },
+  {
+    "id": "ev_0088",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0088",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 2825,
+    "timestamp": "2026-06-01T16:58:26.887Z"
+  },
+  {
+    "id": "ev_0006",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0006",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1062,
+    "timestamp": "2026-06-01T17:16:50.713Z"
+  },
+  {
+    "id": "ev_0084",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0084",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 349,
+    "timestamp": "2026-06-01T17:26:00.011Z"
+  },
+  {
+    "id": "ev_0093",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0093",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 316,
+    "timestamp": "2026-06-01T17:35:48.273Z"
+  },
+  {
+    "id": "ev_0168",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0168",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 445,
+    "timestamp": "2026-06-01T18:12:32.873Z"
+  },
+  {
+    "id": "ev_0129",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0129",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 657,
+    "timestamp": "2026-06-01T19:40:29.130Z"
+  },
+  {
+    "id": "ev_0184",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0184",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 354,
+    "timestamp": "2026-06-01T20:29:09.151Z"
+  },
+  {
+    "id": "ev_0096",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0096",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 4367,
+    "timestamp": "2026-06-01T23:22:55.213Z"
+  },
+  {
+    "id": "ev_0122",
+    "tenantId": "tenant_acme",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0122",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 3567,
+    "timestamp": "2026-06-02T02:09:11.102Z"
+  },
+  {
+    "id": "ev_0113",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0113",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 4322,
+    "timestamp": "2026-06-02T03:48:49.699Z"
+  },
+  {
+    "id": "ev_0050",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0050",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1379,
+    "timestamp": "2026-06-02T05:02:22.093Z"
+  },
+  {
+    "id": "ev_0104",
+    "tenantId": "tenant_initech",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0104",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1126,
+    "timestamp": "2026-06-02T06:30:01.064Z"
+  },
+  {
+    "id": "ev_0030",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0030",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 295,
+    "timestamp": "2026-06-02T07:57:24.539Z"
+  },
+  {
+    "id": "ev_0201",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0201",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 322,
+    "timestamp": "2026-06-02T09:50:05.254Z"
+  },
+  {
+    "id": "ev_0226",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0226",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 2944,
+    "timestamp": "2026-06-02T12:44:16.222Z"
+  },
+  {
+    "id": "ev_0009",
+    "tenantId": "tenant_initech",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0009",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1689,
+    "timestamp": "2026-06-02T13:14:01.491Z"
+  },
+  {
+    "id": "ev_0224",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0224",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 6298,
+    "timestamp": "2026-06-02T14:19:46.003Z"
+  },
+  {
+    "id": "ev_0152",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0152",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 3800,
+    "timestamp": "2026-06-02T16:06:54.086Z"
+  },
+  {
+    "id": "ev_0045",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0045",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 3961,
+    "timestamp": "2026-06-02T19:38:23.381Z"
+  },
+  {
+    "id": "ev_0079",
+    "tenantId": "tenant_globex",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0079",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1166,
+    "timestamp": "2026-06-02T21:16:21.178Z"
+  },
+  {
+    "id": "ev_0081",
+    "tenantId": "tenant_acme",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0081",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 3337,
+    "timestamp": "2026-06-02T22:07:58.753Z"
+  },
+  {
+    "id": "ev_0117",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0117",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2117,
+    "timestamp": "2026-06-02T22:24:18.717Z"
+  },
+  {
+    "id": "ev_0139",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0139",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 186,
+    "timestamp": "2026-06-02T23:27:57.082Z"
+  },
+  {
+    "id": "ev_0196",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0196",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 448,
+    "timestamp": "2026-06-03T00:24:03.702Z"
+  },
+  {
+    "id": "ev_0144",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0144",
+    "status": "failed",
+    "creditsCharged": 10,
+    "latencyMs": 1983,
+    "timestamp": "2026-06-03T01:13:33.535Z"
+  },
+  {
+    "id": "ev_0110",
+    "tenantId": "tenant_globex",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0110",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 4031,
+    "timestamp": "2026-06-03T05:08:29.249Z"
+  },
+  {
+    "id": "ev_0118",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0118",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1718,
+    "timestamp": "2026-06-03T05:20:43.973Z"
+  },
+  {
+    "id": "ev_0207",
+    "tenantId": "tenant_globex",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0207",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 2046,
+    "timestamp": "2026-06-03T05:44:18.963Z"
+  },
+  {
+    "id": "ev_0082",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0082",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 143,
+    "timestamp": "2026-06-03T07:43:11.519Z"
+  },
+  {
+    "id": "ev_0028",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0028",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1617,
+    "timestamp": "2026-06-03T12:24:55.914Z"
+  },
+  {
+    "id": "ev_0075",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0075",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 326,
+    "timestamp": "2026-06-03T15:30:09.504Z"
+  },
+  {
+    "id": "ev_0137",
+    "tenantId": "tenant_globex",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0137",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 469,
+    "timestamp": "2026-06-03T17:09:57.452Z"
+  },
+  {
+    "id": "ev_0054",
+    "tenantId": "tenant_globex",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0054",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2176,
+    "timestamp": "2026-06-03T17:39:10.563Z"
+  },
+  {
+    "id": "ev_0021",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0021",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 4236,
+    "timestamp": "2026-06-03T20:57:59.504Z"
+  },
+  {
+    "id": "ev_0198",
+    "tenantId": "tenant_globex",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0198",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 1759,
+    "timestamp": "2026-06-03T21:00:07.245Z"
+  },
+  {
+    "id": "ev_0098",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0098",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 136,
+    "timestamp": "2026-06-03T23:19:17.369Z"
+  },
+  {
+    "id": "ev_0026",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0026",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 966,
+    "timestamp": "2026-06-04T01:02:43.445Z"
+  },
+  {
+    "id": "ev_0022",
+    "tenantId": "tenant_globex",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0022",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 6770,
+    "timestamp": "2026-06-04T04:06:07.966Z"
+  },
+  {
+    "id": "ev_0065",
+    "tenantId": "tenant_globex",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0065",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 3084,
+    "timestamp": "2026-06-04T04:28:57.200Z"
+  },
+  {
+    "id": "ev_0227",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0227",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 831,
+    "timestamp": "2026-06-04T05:54:24.036Z"
+  },
+  {
+    "id": "ev_0180",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0180",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1322,
+    "timestamp": "2026-06-04T08:07:09.437Z"
+  },
+  {
+    "id": "ev_0169",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0169",
+    "status": "failed",
+    "creditsCharged": 5,
+    "latencyMs": 585,
+    "timestamp": "2026-06-04T09:07:53.737Z"
+  },
+  {
+    "id": "ev_0161",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0161",
+    "status": "canceled",
+    "creditsCharged": 5,
+    "latencyMs": 232,
+    "timestamp": "2026-06-04T10:49:07.883Z"
+  },
+  {
+    "id": "ev_0148",
+    "tenantId": "tenant_globex",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0148",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 1649,
+    "timestamp": "2026-06-04T13:51:35.571Z"
+  },
+  {
+    "id": "ev_0190",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0190",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 168,
+    "timestamp": "2026-06-04T14:00:28.593Z"
+  },
+  {
+    "id": "ev_0106",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0106",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 965,
+    "timestamp": "2026-06-04T19:05:09.020Z"
+  },
+  {
+    "id": "ev_0097",
+    "tenantId": "tenant_acme",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0097",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2298,
+    "timestamp": "2026-06-04T21:02:42.288Z"
+  },
+  {
+    "id": "ev_0236",
+    "tenantId": "tenant_acme",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0236",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 1672,
+    "timestamp": "2026-06-04T22:00:53.893Z"
+  },
+  {
+    "id": "ev_0100",
+    "tenantId": "tenant_globex",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0100",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 3151,
+    "timestamp": "2026-06-04T22:47:44.343Z"
+  },
+  {
+    "id": "ev_0183",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0183",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 4846,
+    "timestamp": "2026-06-04T23:45:08.632Z"
+  },
+  {
+    "id": "ev_0194",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0194",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 248,
+    "timestamp": "2026-06-05T00:26:47.196Z"
+  },
+  {
+    "id": "ev_0070",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0070",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 584,
+    "timestamp": "2026-06-05T05:21:05.164Z"
+  },
+  {
+    "id": "ev_0072",
+    "tenantId": "tenant_globex",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0072",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 3241,
+    "timestamp": "2026-06-05T06:18:53.775Z"
+  },
+  {
+    "id": "ev_0056",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0056",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 627,
+    "timestamp": "2026-06-05T06:25:08.192Z"
+  },
+  {
+    "id": "ev_0170",
+    "tenantId": "tenant_globex",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0170",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 4444,
+    "timestamp": "2026-06-05T08:42:37.228Z"
+  },
+  {
+    "id": "ev_0033",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0033",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2328,
+    "timestamp": "2026-06-05T09:47:23.710Z"
+  },
+  {
+    "id": "ev_0157",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0157",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 3435,
+    "timestamp": "2026-06-05T11:47:39.525Z"
+  },
+  {
+    "id": "ev_0136",
+    "tenantId": "tenant_acme",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0136",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 1672,
+    "timestamp": "2026-06-05T11:50:03.003Z"
+  },
+  {
+    "id": "ev_0240",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0240",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 610,
+    "timestamp": "2026-06-05T12:16:56.103Z"
+  },
+  {
+    "id": "ev_0186",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0186",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1129,
+    "timestamp": "2026-06-05T14:47:01.119Z"
+  },
+  {
+    "id": "ev_0145",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0145",
+    "status": "failed",
+    "creditsCharged": 12,
+    "latencyMs": 1407,
+    "timestamp": "2026-06-05T17:30:14.977Z"
+  },
+  {
+    "id": "ev_0057",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0057",
+    "status": "failed",
+    "creditsCharged": 5,
+    "latencyMs": 470,
+    "timestamp": "2026-06-05T18:33:40.002Z"
+  },
+  {
+    "id": "ev_0166",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0166",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1448,
+    "timestamp": "2026-06-05T18:55:37.499Z"
+  },
+  {
+    "id": "ev_0101",
+    "tenantId": "tenant_globex",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0101",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 2316,
+    "timestamp": "2026-06-05T20:08:01.223Z"
+  },
+  {
+    "id": "ev_0140",
+    "tenantId": "tenant_acme",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0140",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 4584,
+    "timestamp": "2026-06-05T21:08:46.043Z"
+  },
+  {
+    "id": "ev_0063",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0063",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 893,
+    "timestamp": "2026-06-05T23:29:51.762Z"
+  },
+  {
+    "id": "ev_0187",
+    "tenantId": "tenant_acme",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0187",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 6801,
+    "timestamp": "2026-06-06T00:17:16.009Z"
+  },
+  {
+    "id": "ev_0094",
+    "tenantId": "tenant_globex",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0094",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 6279,
+    "timestamp": "2026-06-06T02:47:11.702Z"
+  },
+  {
+    "id": "ev_0071",
+    "tenantId": "tenant_globex",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0071",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 694,
+    "timestamp": "2026-06-06T03:37:49.645Z"
+  },
+  {
+    "id": "ev_0086",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0086",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 833,
+    "timestamp": "2026-06-06T06:21:30.221Z"
+  },
+  {
+    "id": "ev_0019",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0019",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 117,
+    "timestamp": "2026-06-06T10:45:49.625Z"
+  },
+  {
+    "id": "ev_0099",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0099",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 603,
+    "timestamp": "2026-06-06T10:57:31.591Z"
+  },
+  {
+    "id": "ev_0034",
+    "tenantId": "tenant_globex",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0034",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1083,
+    "timestamp": "2026-06-06T11:01:49.884Z"
+  },
+  {
+    "id": "ev_0146",
+    "tenantId": "tenant_acme",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0146",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 8349,
+    "timestamp": "2026-06-06T12:53:37.514Z"
+  },
+  {
+    "id": "ev_0080",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0080",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 3113,
+    "timestamp": "2026-06-06T13:10:55.839Z"
+  },
+  {
+    "id": "ev_0108",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0108",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 789,
+    "timestamp": "2026-06-06T15:46:02.296Z"
+  },
+  {
+    "id": "ev_0176",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0176",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 1481,
+    "timestamp": "2026-06-06T17:29:27.306Z"
+  },
+  {
+    "id": "ev_0151",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0151",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 190,
+    "timestamp": "2026-06-06T17:33:21.632Z"
+  },
+  {
+    "id": "ev_0203",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0203",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 3476,
+    "timestamp": "2026-06-06T20:50:40.778Z"
+  },
+  {
+    "id": "ev_0216",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0216",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1438,
+    "timestamp": "2026-06-06T21:19:49.570Z"
+  },
+  {
+    "id": "ev_0114",
+    "tenantId": "tenant_acme",
+    "toolId": "web_search",
+    "taskId": "task_hist_0114",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 488,
+    "timestamp": "2026-06-06T21:20:51.816Z"
+  },
+  {
+    "id": "ev_0135",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0135",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 92,
+    "timestamp": "2026-06-06T22:01:58.581Z"
+  },
+  {
+    "id": "ev_0044",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0044",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 461,
+    "timestamp": "2026-06-06T22:12:28.418Z"
+  },
+  {
+    "id": "ev_0160",
+    "tenantId": "tenant_globex",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0160",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 785,
+    "timestamp": "2026-06-07T00:17:38.575Z"
+  },
+  {
+    "id": "ev_0095",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0095",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 3934,
+    "timestamp": "2026-06-07T01:49:32.231Z"
+  },
+  {
+    "id": "ev_0103",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0103",
+    "status": "failed",
+    "creditsCharged": 2,
+    "latencyMs": 103,
+    "timestamp": "2026-06-07T02:46:52.811Z"
+  },
+  {
+    "id": "ev_0025",
+    "tenantId": "tenant_globex",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0025",
+    "status": "failed",
+    "creditsCharged": 10,
+    "latencyMs": 1722,
+    "timestamp": "2026-06-07T03:08:48.919Z"
+  },
+  {
+    "id": "ev_0208",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0208",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 1230,
+    "timestamp": "2026-06-07T06:06:28.735Z"
+  },
+  {
+    "id": "ev_0185",
+    "tenantId": "tenant_hooli",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0185",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 7084,
+    "timestamp": "2026-06-07T06:32:12.738Z"
+  },
+  {
+    "id": "ev_0150",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0150",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 627,
+    "timestamp": "2026-06-07T06:59:28.849Z"
+  },
+  {
+    "id": "ev_0078",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0078",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1091,
+    "timestamp": "2026-06-07T07:34:14.211Z"
+  },
+  {
+    "id": "ev_0029",
+    "tenantId": "tenant_acme",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0029",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1403,
+    "timestamp": "2026-06-07T08:12:07.084Z"
+  },
+  {
+    "id": "ev_0206",
+    "tenantId": "tenant_globex",
+    "toolId": "image_gen",
+    "taskId": "task_hist_0206",
+    "status": "succeeded",
+    "creditsCharged": 25,
+    "latencyMs": 3003,
+    "timestamp": "2026-06-07T09:47:42.436Z"
+  },
+  {
+    "id": "ev_0069",
+    "tenantId": "tenant_globex",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0069",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 3255,
+    "timestamp": "2026-06-07T10:03:57.506Z"
+  },
+  {
+    "id": "ev_0202",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0202",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1339,
+    "timestamp": "2026-06-07T10:22:50.002Z"
+  },
+  {
+    "id": "ev_0165",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0165",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 285,
+    "timestamp": "2026-06-07T10:57:58.977Z"
+  },
+  {
+    "id": "ev_0059",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0059",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 329,
+    "timestamp": "2026-06-07T11:32:49.591Z"
+  },
+  {
+    "id": "ev_0232",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0232",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 5258,
+    "timestamp": "2026-06-07T13:54:09.531Z"
+  },
+  {
+    "id": "ev_0041",
+    "tenantId": "tenant_acme",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0041",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 1962,
+    "timestamp": "2026-06-07T14:20:48.416Z"
+  },
+  {
+    "id": "ev_0230",
+    "tenantId": "tenant_globex",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0230",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2518,
+    "timestamp": "2026-06-07T14:38:48.193Z"
+  },
+  {
+    "id": "ev_0048",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0048",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 787,
+    "timestamp": "2026-06-07T19:14:35.352Z"
+  },
+  {
+    "id": "ev_0142",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0142",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 4377,
+    "timestamp": "2026-06-07T20:17:04.278Z"
+  },
+  {
+    "id": "ev_0205",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0205",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 4149,
+    "timestamp": "2026-06-07T21:37:32.508Z"
+  },
+  {
+    "id": "ev_0074",
+    "tenantId": "tenant_hooli",
+    "toolId": "web_search",
+    "taskId": "task_hist_0074",
+    "status": "failed",
+    "creditsCharged": 5,
+    "latencyMs": 173,
+    "timestamp": "2026-06-08T00:03:54.522Z"
+  },
+  {
+    "id": "ev_0192",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0192",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 881,
+    "timestamp": "2026-06-08T00:47:15.140Z"
+  },
+  {
+    "id": "ev_0010",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0010",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 3553,
+    "timestamp": "2026-06-08T01:18:57.082Z"
+  },
+  {
+    "id": "ev_0016",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0016",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 3371,
+    "timestamp": "2026-06-08T01:20:09.398Z"
+  },
+  {
+    "id": "ev_0011",
+    "tenantId": "tenant_acme",
+    "toolId": "send_email",
+    "taskId": "task_hist_0011",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 202,
+    "timestamp": "2026-06-08T02:15:06.795Z"
+  },
+  {
+    "id": "ev_0111",
+    "tenantId": "tenant_hooli",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0111",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 4713,
+    "timestamp": "2026-06-08T04:38:54.160Z"
+  },
+  {
+    "id": "ev_0164",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0164",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 103,
+    "timestamp": "2026-06-08T06:43:38.635Z"
+  },
+  {
+    "id": "ev_0155",
+    "tenantId": "tenant_initech",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0155",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 1581,
+    "timestamp": "2026-06-08T06:57:11.212Z"
+  },
+  {
+    "id": "ev_0053",
+    "tenantId": "tenant_hooli",
+    "toolId": "send_email",
+    "taskId": "task_hist_0053",
+    "status": "succeeded",
+    "creditsCharged": 2,
+    "latencyMs": 222,
+    "timestamp": "2026-06-08T07:05:15.619Z"
+  },
+  {
+    "id": "ev_0015",
+    "tenantId": "tenant_hooli",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0015",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1540,
+    "timestamp": "2026-06-08T07:39:44.704Z"
+  },
+  {
+    "id": "ev_0175",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0175",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1341,
+    "timestamp": "2026-06-08T08:30:44.147Z"
+  },
+  {
+    "id": "ev_0040",
+    "tenantId": "tenant_initech",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0040",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 1342,
+    "timestamp": "2026-06-08T14:38:07.854Z"
+  },
+  {
+    "id": "ev_0005",
+    "tenantId": "tenant_globex",
+    "toolId": "web_search",
+    "taskId": "task_hist_0005",
+    "status": "succeeded",
+    "creditsCharged": 5,
+    "latencyMs": 213,
+    "timestamp": "2026-06-08T14:59:07.112Z"
+  },
+  {
+    "id": "ev_0179",
+    "tenantId": "tenant_hooli",
+    "toolId": "code_exec",
+    "taskId": "task_hist_0179",
+    "status": "succeeded",
+    "creditsCharged": 15,
+    "latencyMs": 2002,
+    "timestamp": "2026-06-08T15:34:03.537Z"
+  },
+  {
+    "id": "ev_0167",
+    "tenantId": "tenant_globex",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0167",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 2468,
+    "timestamp": "2026-06-08T16:34:00.861Z"
+  },
+  {
+    "id": "ev_0121",
+    "tenantId": "tenant_acme",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0121",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 2974,
+    "timestamp": "2026-06-08T17:02:26.378Z"
+  },
+  {
+    "id": "ev_0234",
+    "tenantId": "tenant_initech",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0234",
+    "status": "canceled",
+    "creditsCharged": 8,
+    "latencyMs": 1004,
+    "timestamp": "2026-06-08T18:05:01.262Z"
+  },
+  {
+    "id": "ev_0125",
+    "tenantId": "tenant_globex",
+    "toolId": "data_extract",
+    "taskId": "task_hist_0125",
+    "status": "succeeded",
+    "creditsCharged": 8,
+    "latencyMs": 707,
+    "timestamp": "2026-06-08T18:10:06.313Z"
+  },
+  {
+    "id": "ev_0102",
+    "tenantId": "tenant_hooli",
+    "toolId": "llm_completion",
+    "taskId": "task_hist_0102",
+    "status": "succeeded",
+    "creditsCharged": 10,
+    "latencyMs": 1250,
+    "timestamp": "2026-06-08T20:43:43.490Z"
+  },
+  {
+    "id": "ev_0014",
+    "tenantId": "tenant_globex",
+    "toolId": "transcribe",
+    "taskId": "task_hist_0014",
+    "status": "succeeded",
+    "creditsCharged": 12,
+    "latencyMs": 2791,
+    "timestamp": "2026-06-08T22:08:15.985Z"
+  }
+]

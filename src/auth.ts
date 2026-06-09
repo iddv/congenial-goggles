@@ -1,30 +1,34 @@
 import type { Request, Response, NextFunction } from "express";
-import type { Tenant } from "./types";
+import type { Tenant, Scope } from "./types";
 import { ApiError } from "./middleware/errorHandler";
 
-// Makes `req.tenant` available to downstream handlers once a request has been
-// authenticated. (TypeScript declaration merging — this is the typed way to
-// attach data to the request, instead of `(req as any).tenant = ...`.)
+// Typed request augmentation — the idiomatic way to attach data to a request
+// (instead of `(req as any).tenant = ...`). Once authenticated, handlers can
+// read `req.tenant` and `req.scope`.
 declare global {
   // eslint-disable-next-line @typescript-eslint/no-namespace
   namespace Express {
     interface Request {
       tenant?: Tenant;
+      scope?: Scope;
     }
   }
 }
 
 /**
- * TODO(candidate): Authenticate the request using a bearer token.
+ * TODO(candidate): Authenticate the request using a bearer API key.
  *
- * Requirements (see README § "Your Task" → 1. Authentication):
- *   - Read the token from the `Authorization: Bearer <token>` header.
- *   - Resolve it to a tenant (the store has a helper for this).
- *   - On success: attach the tenant to `req` and continue down the chain.
- *   - On a missing / malformed / unknown token: reject the request.
+ * Requirements (see README § Authentication & authorization):
+ *   - Read the key from `Authorization: Bearer <api_key>`.
+ *   - Resolve it via the store to an { tenantId, scope } record.
+ *   - On success attach the tenant AND the key's scope to the request.
+ *   - Reject missing / malformed / unknown keys.
  *
- * This stub returns 501 so that protected routes fail loudly until you
- * implement it. Replace the body.
+ * Note: authentication (who you are) is separate from authorization (whether
+ * your key's scope permits the operation). The README specifies which routes
+ * require a `write` scope — decide where that check belongs.
+ *
+ * This stub returns 501 until you implement it.
  */
 export function authenticate(req: Request, _res: Response, next: NextFunction): void {
   void req;

@@ -1,15 +1,15 @@
 import express from "express";
 import { toolsRouter } from "./routes/tools";
 import { tasksRouter } from "./routes/tasks";
+import { usageRouter } from "./routes/usage";
 import { authenticate } from "./auth";
 import { errorHandler } from "./middleware/errorHandler";
 
 /**
  * Builds and returns the Express application.
  *
- * Kept as a factory (rather than a top-level `app`) so tests can construct an
- * app instance directly with supertest. The underlying data lives in the
- * shared in-memory `store` (see src/store.ts).
+ * Kept as a factory so tests can construct an app with supertest. State lives
+ * in the shared in-memory `store` (see src/store.ts).
  */
 export function createApp(): express.Express {
   const app = express();
@@ -22,8 +22,8 @@ export function createApp(): express.Express {
   app.use("/tools", toolsRouter);
 
   // --- Authenticated routes ------------------------------------------------
-  // Everything under /tasks requires a valid bearer token.
   app.use("/tasks", authenticate, tasksRouter);
+  app.use("/usage", authenticate, usageRouter);
 
   // --- Error handling (must be last) --------------------------------------
   app.use(errorHandler);
