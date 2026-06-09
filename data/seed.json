@@ -1,0 +1,72 @@
+{
+  "tenants": [
+    {
+      "id": "tenant_acme",
+      "name": "Acme Corp",
+      "apiToken": "sk_live_acme_7f3a9c2b",
+      "creditBudget": 500,
+      "ratePerSecond": 5
+    },
+    {
+      "id": "tenant_globex",
+      "name": "Globex",
+      "apiToken": "sk_live_globex_4d8e1f6a",
+      "creditBudget": 200,
+      "ratePerSecond": 2
+    },
+    {
+      "id": "tenant_initech",
+      "name": "Initech",
+      "apiToken": "sk_live_initech_9b2c5a0d",
+      "creditBudget": 50,
+      "ratePerSecond": 1
+    }
+  ],
+  "tools": [
+    { "id": "web_search", "name": "Web Search", "creditCost": 5, "enabled": true },
+    { "id": "llm_completion", "name": "LLM Completion", "creditCost": 10, "enabled": true },
+    { "id": "code_exec", "name": "Code Execution", "creditCost": 15, "enabled": true },
+    { "id": "data_extract", "name": "Data Extraction", "creditCost": 8, "enabled": true },
+    { "id": "image_gen", "name": "Image Generation", "creditCost": 25, "enabled": true },
+    { "id": "send_email", "name": "Send Email", "creditCost": 2, "enabled": true },
+    { "id": "legacy_scrape", "name": "Legacy Scraper", "creditCost": 4, "enabled": false }
+  ],
+  "tasks": [
+    {
+      "id": "task_1001",
+      "tenantId": "tenant_acme",
+      "toolId": "web_search",
+      "status": "succeeded",
+      "input": { "query": "best espresso beans" },
+      "creditsCharged": 5,
+      "createdAt": "2026-06-01T09:00:00.000Z"
+    },
+    {
+      "id": "task_1002",
+      "tenantId": "tenant_acme",
+      "toolId": "llm_completion",
+      "status": "succeeded",
+      "input": { "prompt": "summarise the attached doc" },
+      "creditsCharged": 10,
+      "createdAt": "2026-06-01T09:05:00.000Z"
+    },
+    {
+      "id": "task_1003",
+      "tenantId": "tenant_acme",
+      "toolId": "code_exec",
+      "status": "failed",
+      "input": { "language": "python", "source": "print(1/0)" },
+      "creditsCharged": 15,
+      "createdAt": "2026-06-01T09:10:00.000Z"
+    },
+    {
+      "id": "task_2001",
+      "tenantId": "tenant_globex",
+      "toolId": "data_extract",
+      "status": "succeeded",
+      "input": { "url": "https://example.com/report.pdf" },
+      "creditsCharged": 8,
+      "createdAt": "2026-06-02T14:30:00.000Z"
+    }
+  ]
+}
